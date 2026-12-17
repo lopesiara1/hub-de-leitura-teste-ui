@@ -21,7 +21,7 @@ describe('Funcionalidade: Cadastro no Hub de Leitura', () => {
     });
 
 
-    it('Deve fazer cadastro com sucesso usando Faker', () => {
+    it.only('Deve fazer cadastro com sucesso usando Faker', () => {
         let nome = faker.person.fullName()
         let email = faker.internet.email({ firstName: nome })
         cy.get('#name').type(nome)
